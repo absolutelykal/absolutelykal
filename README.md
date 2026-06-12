@@ -1,16 +1,13 @@
-## Hi there 👋
+✧ ❝ __i’ve seen the wonders of your world__ ❞ ✧
 
-<!--
-**absolutelykal/absolutelykal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<img width="485" height="461" alt="IMG_2976" src="https://github.com/user-attachments/assets/c4df1744-01f7-48ff-a740-6215cf106c0d" />
+                           
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="20" height="20" alt="IMG_2986" src="https://github.com/user-attachments/assets/dc80c238-10a1-43f2-b29f-bd81f6932c6f" /> ✧ ╰┈➤ c + h always, pls talk to me i love to make new friends
+
+
+<img width="20" height="20" alt="IMG_2986" src="https://github.com/user-attachments/assets/9d155ce0-74e0-4f29-b2b4-cf21da926a8f" /> ✧ ╰┈➤ i afk a lot, whispr me if u wanna talk
+
+
+<img width="20" height="20" alt="IMG_2986" src="https://github.com/user-attachments/assets/dc80c238-10a1-43f2-b29f-bd81f6932c6f" /> ✧ ╰┈➤ no dni except "endogenic systems" and "IRL"s
